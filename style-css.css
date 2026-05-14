@@ -1,0 +1,140 @@
+body.startpage
+{
+	background-color: #ffffff;
+	background-size: cover;
+	background-image: url("Imagini/ire.jpeg");
+	background-attachment: fixed;
+}
+body.iframe1
+{
+	background-color: #000000;
+	border-left: 5px solid #00ff00;
+	font-family: bahnschrift;
+}
+body.fundal_balkan
+{
+	background-image: url("patjernz.jpg");
+}
+.sources
+{
+	font-family:courier;
+}
+.h_regio
+{
+	background-color: #ed00de;
+	color: #ffffff;
+	text-align: center;
+	font-family: courier;
+}
+.h_regioN
+{
+	background-color: #0011ff;
+	color: #ffffff;
+	text-align: center;
+	font-family: Corbel;
+}
+.h_regioM
+{
+	background-color: hsl(30,100%,50%);
+	color: #ffffff;
+	text-align: center;
+	font-family: Vivaldi;
+}
+.h_regioE
+{
+	background-color: hsl(0,100%,35%);
+	color: #ffffff;
+	text-align: center;
+	font-family: PMingLiU-ExtB;
+}
+.h_regioC
+{
+	background-color: #000000;
+	color: #ffffff;
+	text-align: center;
+	font-family: Old English Text MT;
+}
+.h_regio_2
+{
+	background-color: hsl(120,100%,30%);
+	color: #ffffff;
+	text-align: center;
+	font-family: lucida calligraphy;
+}
+h1.titlu
+{
+	background-color: #ffffff;
+	color: #00ff00;
+	font-family: bahnschrift;
+	text-align: center;	
+}
+h1.
+.h_balkans_2
+{
+	color: hsl(0,100%,35%);
+	font-family: bahnschrift;
+}
+.h_west_2
+{
+	color: hsl(120,100%,35%);
+	font-family: bahnschrift;
+}
+.h_north_2
+{
+	color: hsl(240,100%,50%);
+	font-family: bahnschrift;
+}
+.h_centre_2
+{
+	font-family: bahnschrift;
+}
+.h_medit_2
+{
+	color: hsl(60,100%,45%);
+	font-family: bahnschrift;
+}
+.h_east_2
+{
+	color: hsl(0,100%,35%);
+	font-family: bahnschrift;
+}
+.titlu2
+{
+	background-color: #ffffff;
+	color: #000000;
+	font-family: bahnschrift;
+	text-align: left;
+}
+p.paragraf
+{
+	text-indent: 75px;
+	color: #0000ff;
+	font-family: bahnschrift;
+	text-align: justify;
+}
+p.paragraf_balkan
+{
+	text-indent: 75px;
+	color: #000000;
+	font-family: bahnschrift;
+	text-align: justify;
+}
+li.item_regio
+{
+	color: #000000;
+	font-family: bahnschrift;
+}
+ul.bulletpoints1 {list-style-type: none;}
+li.item {font-size: 16px;}
+a:link, a:active, a:visited
+{
+	color: hsl(240,100%,50%);
+	background-color: transparent;
+	text-decoration: none;
+}
+a:hover
+{
+	color: #ff0000;
+	background-color: transparent;
+	text-decoration: underline;
+}
